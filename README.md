@@ -1,6 +1,6 @@
 # IMAD5112_assignment1
 Assignment1
-IMAD5112 Assignment 1 – Welcome App
+IMAD5112 Assignment 1 
 ===================================
 
 Overview
